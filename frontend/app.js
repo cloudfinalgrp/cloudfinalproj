@@ -1,4 +1,4 @@
-const API_BASE_URL = "http://localhost:5050";
+const API_BASE_URL = "https://todo-backend-905755628328.us-central1.run.app";
 
 document.addEventListener("DOMContentLoaded", () => {
   const form = document.getElementById("todo-form");
